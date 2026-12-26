@@ -45,7 +45,7 @@ You make the final decision. The skill gives no grade.
 
 ## Install
 
-**On claude.ai:** download `petit-pois.zip` from the [latest release](https://github.com/RaniaWERDA/petit-pois/releases/latest), open [claude.ai/plugins](https://claude.ai/plugins), select **Add**, then **Upload plugin**. Code execution must be turned on in your settings.
+**On claude.ai:** download the [Petit Pois ZIP file](https://github.com/RaniaWERDA/petit-pois/archive/refs/heads/main.zip) (do not unzip it), open [claude.ai/plugins](https://claude.ai/plugins), select **Add**, then **Upload plugin**. Code execution must be turned on in your settings.
 
 **In Claude Code:**
 

@@ -45,7 +45,7 @@ La décision finale vous revient. Le skill ne donne pas de note.
 
 ## Installer
 
-**Sur claude.ai :** téléchargez `petit-pois.zip` depuis la [dernière version](https://github.com/RaniaWERDA/petit-pois/releases/latest), ouvrez [claude.ai/plugins](https://claude.ai/plugins), choisissez **Add**, puis **Upload plugin**. L'exécution de code doit être activée dans vos réglages.
+**Sur claude.ai :** téléchargez le [fichier ZIP de Petit Pois](https://github.com/RaniaWERDA/petit-pois/archive/refs/heads/main.zip) (sans le décompresser), ouvrez [claude.ai/plugins](https://claude.ai/plugins), choisissez **Add**, puis **Upload plugin**. L'exécution de code doit être activée dans vos réglages.
 
 **Dans Claude Code :**
 
