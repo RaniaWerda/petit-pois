@@ -1,7 +1,7 @@
 {
   "name": "petit-pois",
   "displayName": "Petit Pois",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Reviews a training module against the client's brief. First hides mistakes in a copy to show what the review catches and what it misses.",
   "author": {
     "name": "Rania Werda"
