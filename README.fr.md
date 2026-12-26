@@ -45,19 +45,19 @@ La décision finale vous revient. Le skill ne donne pas de note.
 
 ## Installer
 
-**Sur claude.ai :** téléchargez le [fichier ZIP de Petit Pois](https://github.com/RaniaDesigning/petit-pois/archive/refs/heads/main.zip) (sans le décompresser), ouvrez [claude.ai/plugins](https://claude.ai/plugins), choisissez **Add**, puis **Upload plugin**. L'exécution de code doit être activée dans vos réglages.
+**Sur claude.ai :** téléchargez le [fichier ZIP de Petit Pois](https://github.com/RaniaWerda/petit-pois/archive/refs/heads/main.zip) (sans le décompresser), ouvrez [claude.ai/plugins](https://claude.ai/plugins), choisissez **Add**, puis **Upload plugin**. L'exécution de code doit être activée dans vos réglages.
 
 **Dans Claude Code :**
 
 ```
-/plugin marketplace add RaniaDesigning/petit-pois
+/plugin marketplace add RaniaWerda/petit-pois
 /plugin install petit-pois@petit-pois
 ```
 
 **Avec la commande skills** (elle peut aussi l'installer dans d'autres agents, comme Cursor ou Codex, où Petit Pois n'a pas été essayé) :
 
 ```
-npx skills add RaniaDesigning/petit-pois
+npx skills add RaniaWerda/petit-pois
 ```
 
 ## L'utiliser sur votre module
@@ -93,6 +93,6 @@ Cacher des défauts pour tester un relecteur n'est pas une idée nouvelle. Petit
 
 ## Aider à l'améliorer
 
-Vous avez vu une erreur passer inaperçue dans un vrai module ? [Racontez-la](https://github.com/RaniaDesigning/petit-pois/issues/new/choose). Aucun code à écrire. Voir [CONTRIBUTING.md](CONTRIBUTING.md).
+Vous avez vu une erreur passer inaperçue dans un vrai module ? [Racontez-la](https://github.com/RaniaWerda/petit-pois/issues/new/choose). Aucun code à écrire. Voir [CONTRIBUTING.md](CONTRIBUTING.md).
 
 Créé par [Rania Werda](https://raniawerda.com), ingénieure pédagogique. [Licence MIT](LICENSE).
