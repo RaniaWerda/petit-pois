@@ -1,0 +1,18 @@
+name: Something does not work · Un problème
+description: Installation, demo or report · Installation, démonstration ou rapport
+labels: ["bug"]
+body:
+  - type: input
+    id: where
+    attributes:
+      label: Where do you use it? · Où l'utilisez-vous ?
+      placeholder: claude.ai, Claude Code, Cursor...
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened? · Que s'est-il passé ?
+      description: No client documents, please · Aucun document de client, merci
+    validations:
+      required: true

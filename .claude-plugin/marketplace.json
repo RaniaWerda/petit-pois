@@ -1,0 +1,14 @@
+{
+  "name": "petit-pois",
+  "description": "Petit Pois: find out what your AI review misses",
+  "owner": {
+    "name": "Rania Werda"
+  },
+  "plugins": [
+    {
+      "name": "petit-pois",
+      "source": "./",
+      "description": "Reviews a training module against the client's brief. First hides mistakes in a copy to show what the review catches and what it misses."
+    }
+  ]
+}

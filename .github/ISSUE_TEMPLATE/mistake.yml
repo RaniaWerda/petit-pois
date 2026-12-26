@@ -1,0 +1,30 @@
+name: Share a mistake · Partager une erreur
+description: A mistake you have really met in a training module · Une erreur vraiment rencontrée dans un module
+labels: ["mistake"]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What was wrong? · Qu'est-ce qui n'allait pas ?
+      description: No names, nothing confidential · Aucun nom, rien de confidentiel
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Error or omission? · Erreur ou absence ?
+      options:
+        - Something was wrong · Un élément était faux
+        - Something was missing · Un élément manquait
+    validations:
+      required: true
+  - type: textarea
+    id: notice
+    attributes:
+      label: How could someone notice it? · Comment pouvait-on la remarquer ?
+    validations:
+      required: true
+  - type: textarea
+    id: effect
+    attributes:
+      label: What was the effect on learners? · Quel effet sur les apprenants ?
