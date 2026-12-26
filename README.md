@@ -45,19 +45,19 @@ You make the final decision. The skill gives no grade.
 
 ## Install
 
-**On claude.ai:** download the [Petit Pois ZIP file](https://github.com/RaniaWERDA/petit-pois/archive/refs/heads/main.zip) (do not unzip it), open [claude.ai/plugins](https://claude.ai/plugins), select **Add**, then **Upload plugin**. Code execution must be turned on in your settings.
+**On claude.ai:** download the [Petit Pois ZIP file](https://github.com/RaniaDesigning/petit-pois/archive/refs/heads/main.zip) (do not unzip it), open [claude.ai/plugins](https://claude.ai/plugins), select **Add**, then **Upload plugin**. Code execution must be turned on in your settings.
 
 **In Claude Code:**
 
 ```
-/plugin marketplace add RaniaWERDA/petit-pois
+/plugin marketplace add RaniaDesigning/petit-pois
 /plugin install petit-pois@petit-pois
 ```
 
 **With the skills command line** (it can also install to other agents, such as Cursor or Codex, where Petit Pois has not been tried):
 
 ```
-npx skills add RaniaWERDA/petit-pois
+npx skills add RaniaDesigning/petit-pois
 ```
 
 ## Use it on your own module
@@ -93,6 +93,6 @@ Planting mistakes to test a reviewer is not a new idea. Petit Pois was inspired 
 
 ## Help it improve
 
-Have you seen a mistake slip through in a real module? [Tell us about it](https://github.com/RaniaWERDA/petit-pois/issues/new/choose). You don't need to write code. See [CONTRIBUTING.md](CONTRIBUTING.md).
+Have you seen a mistake slip through in a real module? [Tell us about it](https://github.com/RaniaDesigning/petit-pois/issues/new/choose). You don't need to write code. See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 Created by [Rania Werda](https://raniawerda.com), instructional designer. [MIT License](LICENSE).
