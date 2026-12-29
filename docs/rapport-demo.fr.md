@@ -2,7 +2,7 @@
 
 **Démonstration : 6 défauts retrouvés sur 6**
 
-🟩🟩🟩🟩🟩🟩
+🟦🟦🟦🟦🟦🟦
 
 Ce sont les 6 défauts déjà connus du module d'exemple. Ce compte est distinct de l'épreuve ci-dessous, qui porte sur 6 autres défauts cachés dans une copie.
 
@@ -12,7 +12,7 @@ Avant de relire, 6 défauts ont été cachés dans une copie du module. Les rele
 
 6 défauts cachés, 6 repérés, 0 manqué
 
-🟩🟩🟩🟩🟩🟩
+🟦🟦🟦🟦🟦🟦
 
 Erreurs repérées : 3 sur 3. Absences repérées : 3 sur 3.
 

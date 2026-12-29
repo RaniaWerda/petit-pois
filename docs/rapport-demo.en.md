@@ -2,7 +2,7 @@
 
 **Demonstration: 6 flaws found out of 6**
 
-🟩🟩🟩🟩🟩🟩
+🟦🟦🟦🟦🟦🟦
 
 These are the 6 flaws already known to be in the example module. This count is separate from the trial below, which concerns 6 other flaws hidden in a copy.
 
@@ -12,7 +12,7 @@ Before reviewing, 6 flaws were hidden in a copy of the module. The reviewers wer
 
 6 hidden flaws, 6 spotted, 0 missed
 
-🟩🟩🟩🟩🟩🟩
+🟦🟦🟦🟦🟦🟦
 
 Errors spotted: 3 out of 3. Omissions spotted: 3 out of 3.
 

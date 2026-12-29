@@ -6,7 +6,7 @@
 
 Petit Pois is a skill for Claude. It reviews a training module against what the client asked for. Before that, it hides mistakes in a copy of the module and has it reviewed by agents that are not warned. You see what was caught, and what was missed.
 
-In the fairy tale, a pea hidden under the mattresses shows who is a real princess. Here, a hidden mistake shows what a review can and cannot see.
+These hidden mistakes are its "peas" ("petit pois" is French for pea). They show what a review can and cannot see.
 
 ## Try it with nothing to prepare
 
@@ -22,7 +22,7 @@ Can you find all six before the skill does? Read the [client's request](skills/p
 
 This is the start of a real report, from the demo:
 
-> **Demonstration: 6 flaws found out of 6** 🟩🟩🟩🟩🟩🟩
+> **Demonstration: 6 flaws found out of 6** 🟦🟦🟦🟦🟦🟦
 >
 > **1. The refund limit is wrong**
 > Passage: "which a sales assistant can give alone up to €50. Above that, the manager decides."

@@ -6,7 +6,7 @@
 
 Petit Pois est un skill pour Claude. Il relit un module de formation en le comparant à la demande du client. Mais avant, il cache des défauts dans une copie du module et la fait relire par des agents qui ne sont pas prévenus. Vous voyez ce qui a été repéré, et ce qui a été manqué.
 
-Dans le conte, un petit pois caché sous les matelas révèle la vraie princesse. Ici, un défaut caché révèle ce qu'une relecture sait voir, ou non.
+Ces défauts cachés sont ses « petits pois ». Ils révèlent ce qu'une relecture sait voir, ou non.
 
 ## L'essayer sans rien préparer
 
@@ -22,7 +22,7 @@ Trouverez-vous les six avant lui ? Lisez la [demande du client](skills/petit-poi
 
 Voici le début d'un vrai rapport, celui de la démonstration :
 
-> **Démonstration : 6 défauts retrouvés sur 6** 🟩🟩🟩🟩🟩🟩
+> **Démonstration : 6 défauts retrouvés sur 6** 🟦🟦🟦🟦🟦🟦
 >
 > **1. Le seuil de remboursement est faux**
 > Passage : « que la vendeuse ou le vendeur peut accorder seul jusqu'à 50 €. Au-delà, le responsable décide. »
